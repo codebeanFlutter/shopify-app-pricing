@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-11-17T12:13:05+00:00",
+  "updatedAt": "2026-12-05T12:22:48+00:00",
   "appCount": 16,
   "apps": [
     {
@@ -434,66 +434,102 @@
     {
       "slug": "codebeans-discount-engine",
       "url": "https://apps.shopify.com/codebeans-discount-engine",
-      "name": "Codebeans Discount Engine",
+      "name": "CB: Product Bundles BOGO, BYOB",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Forever free",
+          "name": "Free",
           "priceText": "Free",
           "price": 0,
           "interval": null,
           "features": [
-            "Unlimited campaigns",
-            "Unlimited campaign types",
-            "For Development Store Only"
+            "5 active bundles",
+            "Fixed bundles and multipacks",
+            "Quantity breaks and Buy X Get Y",
+            "Frequently bought together",
+            "Scheduling and countdown timers",
+            "Widget styles in 17 languages"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Basic",
-          "priceText": "$20",
-          "price": 20,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "Basic Features",
-            "Unlimited campaigns",
-            "Gift limit",
-            "Gift multiplier",
-            "Customer targeting: segment, location..."
+            "Everything in Free, plus:",
+            "10 active bundles",
+            "Mix and match and tiered discounts",
+            "Free gifts and add-on upsells",
+            "Spend and save, subscriptions",
+            "No revenue or order caps"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advanced",
-          "priceText": "$60",
-          "price": 60,
+          "name": "Growth",
+          "priceText": "$19",
+          "price": 19,
           "interval": "month",
           "features": [
-            "1 Customization",
-            "Unlimited campaigns",
-            "Gift limit",
-            "Gift multiplier",
-            "Customer targeting: segment, location..."
+            "Everything in Starter, plus:",
+            "Unlimited bundles",
+            "Build-your-own box page",
+            "All 19 bundle types"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Plus",
+          "name": "Pro",
+          "priceText": "$39",
+          "price": 39,
+          "interval": "month",
+          "features": [
+            "Everything in Growth, plus:",
+            "Revenue, AOV and conversion funnel",
+            "Top bundles and insights",
+            "CSV export of bundle sales"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
           "priceText": "$99",
           "price": 99,
           "interval": "month",
           "features": [
-            "For All Stores",
-            "All features",
-            "3 Customization"
+            "Everything in Pro, plus:",
+            "REST API for headless stores",
+            "Custom card templates",
+            "Custom CSS",
+            "Onboarding call and setup help",
+            "Priority support"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$299",
+          "price": 299,
+          "interval": "month",
+          "features": [
+            "Everything in Scale, plus:",
+            "Custom bundle logic and discount rules",
+            "Custom widget design for your theme",
+            "Headless and Hydrogen integration help",
+            "Dedicated support channel",
+            "New features built for your store"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
@@ -1092,10 +1128,6 @@
           "priceText": "$3",
           "price": 3,
           "interval": "month",
-          "yearlyPrice": 30,
-          "notes": [
-            "or $30/year and save 17%"
-          ],
           "features": [
             "- All Free Plan included",
             "- Hide by cart total, country, discount",
@@ -1111,10 +1143,6 @@
           "priceText": "$5",
           "price": 5,
           "interval": "month",
-          "yearlyPrice": 45,
-          "notes": [
-            "or $45/year and save 25%"
-          ],
           "features": [
             "- All Premium Plan Included",
             "- Hide by multiple conditions at once",
@@ -1129,10 +1157,6 @@
           "priceText": "$7",
           "price": 7,
           "interval": "month",
-          "yearlyPrice": 70,
-          "notes": [
-            "or $70/year and save 17%"
-          ],
           "features": [
             "- All Advanced Plan Included",
             "- Country Mapper",

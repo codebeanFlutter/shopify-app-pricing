@@ -1,5 +1,25 @@
 # Pricing changes
 
+## 2026-12-05T12:22:48+00:00
+
+- CB: Product Bundles BOGO, BYOB: name Codebeans Discount Engine -> CB: Product Bundles BOGO, BYOB
+- CB: Product Bundles BOGO, BYOB: new plan 'Scale' ($99)
+- CB: Product Bundles BOGO, BYOB: new plan 'Pro' ($39)
+- CB: Product Bundles BOGO, BYOB: new plan 'Starter' ($9.99)
+- CB: Product Bundles BOGO, BYOB: new plan 'Enterprise' ($299)
+- CB: Product Bundles BOGO, BYOB: new plan 'Growth' ($19)
+- CB: Product Bundles BOGO, BYOB: new plan 'Free' (Free)
+- CB: Product Bundles BOGO, BYOB: plan removed 'Advanced'
+- CB: Product Bundles BOGO, BYOB: plan removed 'Basic'
+- CB: Product Bundles BOGO, BYOB: plan removed 'Forever free'
+- CB: Product Bundles BOGO, BYOB: plan removed 'Plus'
+- Codebeans Payment Rules Pro / Advanced: yearlyPrice 45 -> None
+- Codebeans Payment Rules Pro / Advanced: notes ['or $45/year and save 25%'] -> None
+- Codebeans Payment Rules Pro / Ultimate: yearlyPrice 70 -> None
+- Codebeans Payment Rules Pro / Ultimate: notes ['or $70/year and save 17%'] -> None
+- Codebeans Payment Rules Pro / Basic: yearlyPrice 30 -> None
+- Codebeans Payment Rules Pro / Basic: notes ['or $30/year and save 17%'] -> None
+
 ## 2026-11-17T12:13:05+00:00
 
 - Codebeans Geolocation / Basic: yearlyPrice 225 -> None

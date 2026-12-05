@@ -1,9 +1,9 @@
 {
-  "lastRunAt": "2026-12-01T21:43:57+00:00",
+  "lastRunAt": "2026-12-05T12:22:48+00:00",
   "status": "success",
   "appCount": 16,
-  "planCount": 65,
-  "changed": false,
-  "changeCount": 0,
-  "dataUpdatedAt": "2026-11-17T12:13:05+00:00"
+  "planCount": 67,
+  "changed": true,
+  "changeCount": 17,
+  "dataUpdatedAt": "2026-12-05T12:22:48+00:00"
 }
