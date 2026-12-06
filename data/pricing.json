@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-05T12:22:48+00:00",
+  "updatedAt": "2026-12-06T12:19:00+00:00",
   "appCount": 16,
   "apps": [
     {
@@ -403,37 +403,8 @@
       ]
     },
     {
-      "slug": "codebeans-checkout-rules-pro",
-      "url": "https://apps.shopify.com/codebeans-checkout-rules-pro",
-      "name": "CB Checkout Rules",
-      "rating": 5.0,
-      "reviewCount": 2,
-      "currency": "USD",
-      "plans": [
-        {
-          "name": "Pro Plan",
-          "priceText": "$12.50",
-          "price": 12.5,
-          "interval": "month",
-          "yearlyPrice": 120,
-          "notes": [
-            "or $120/year and save 20%"
-          ],
-          "features": [
-            "Manage your Checkout Favicon Profiles",
-            "Upload or Replace Your Checkout Favicon",
-            "Checkout Favicon Preview",
-            "Upload Favicon Images By URL or File",
-            "Checkout Validation Rules"
-          ],
-          "trial": null,
-          "trialDays": 0
-        }
-      ]
-    },
-    {
-      "slug": "codebeans-discount-engine",
-      "url": "https://apps.shopify.com/codebeans-discount-engine",
+      "slug": "cb-product-bundles",
+      "url": "https://apps.shopify.com/cb-product-bundles",
       "name": "CB: Product Bundles BOGO, BYOB",
       "rating": 5.0,
       "reviewCount": 2,
@@ -534,28 +505,115 @@
       ]
     },
     {
-      "slug": "codebeans-discount-engine-pro",
-      "url": "https://apps.shopify.com/codebeans-discount-engine-pro",
-      "name": "Codebeans Discount Engine Pro",
+      "slug": "codebeans-checkout-rules-pro",
+      "url": "https://apps.shopify.com/codebeans-checkout-rules-pro",
+      "name": "CB Checkout Rules",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Basic",
-          "priceText": "$9",
-          "price": 9,
+          "name": "Pro Plan",
+          "priceText": "$12.50",
+          "price": 12.5,
+          "interval": "month",
+          "yearlyPrice": 120,
+          "notes": [
+            "or $120/year and save 20%"
+          ],
+          "features": [
+            "Manage your Checkout Favicon Profiles",
+            "Upload or Replace Your Checkout Favicon",
+            "Checkout Favicon Preview",
+            "Upload Favicon Images By URL or File",
+            "Checkout Validation Rules"
+          ],
+          "trial": null,
+          "trialDays": 0
+        }
+      ]
+    },
+    {
+      "slug": "codebeans-discount-engine-pro",
+      "url": "https://apps.shopify.com/codebeans-discount-engine-pro",
+      "name": "CB: Volume Discounts, BOGO",
+      "rating": 5.0,
+      "reviewCount": 2,
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "Up to 3 discount campaigns",
+            "All discount types",
+            "Customer and cart rules",
+            "Automatic or code discounts",
+            "Start and end dates",
+            "All store discounts in one list"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "Automatic discount price on product page",
-            "Automatic discount price on collection",
-            "Automatic discount price on Search Page",
-            "Best Discount Calculation",
-            "Bulk Sync Jobs",
-            "Easy to Use"
+            "Up to 15 discount campaigns",
+            "Everything in Free",
+            "Strike-through prices and labels",
+            "Collection and search page prices",
+            "Theme blocks and volume table"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
+          "interval": "month",
+          "features": [
+            "Unlimited discount campaigns",
+            "Everything in Starter",
+            "Discount Manager code rules",
+            "Accept, reject or replace codes"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Cart Transform bundles",
+            "Line titles, images and prices",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$199",
+          "price": 199,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Scripts to Functions migration",
+            "Custom discount logic",
+            "Onboarding call and setup help",
+            "Custom work billed via Shopify"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
@@ -643,7 +701,7 @@
     {
       "slug": "codebeans-onboard-b2b",
       "url": "https://apps.shopify.com/codebeans-onboard-b2b",
-      "name": "CB B2B Partner Onboard",
+      "name": "CB: Customer Portal, B2B Forms",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
@@ -1170,7 +1228,7 @@
     {
       "slug": "shopy-bulk-image-upload",
       "url": "https://apps.shopify.com/shopy-bulk-image-upload",
-      "name": "Codebeans Bulk Image Upload",
+      "name": "CB: Bulk Image Upload by SKU",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
@@ -1181,73 +1239,76 @@
           "price": 0,
           "interval": null,
           "features": [
-            "Bulk Upload up to 25 images",
-            "Match by SKU,Barcode, Title or METAFIELD",
-            "Seamlessly Replace Existing Images",
-            "Google Drive Integration"
+            "Limited image uploads to try the app",
+            "Google Drive, Dropbox and computer",
+            "All 12 matching rules",
+            "Product and variant images",
+            "Review matches before upload"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Premium",
-          "priceText": "$69",
-          "price": 69,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
-          "yearlyPrice": 750,
-          "notes": [
-            "or $750/year and save 9%"
-          ],
           "features": [
-            "For Shopify Basic, Grow & Lower Plans",
-            "Unlimited Bulk Product Image Uploads",
-            "Match by SKU,Barcode, Title or METAFIELD",
-            "Seamlessly Replace Existing Images",
-            "Personalized Initial Setup Guidance",
-            "Priority Access in Upload Queue",
-            "Tailored, Store Specific Image Matching"
+            "Unlimited image uploads",
+            "Google Drive, Dropbox and computer",
+            "All 12 matching rules",
+            "Product and variant images",
+            "Auto alt text and resizing",
+            "Excel export and email reports"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Premium PRO",
-          "priceText": "$99",
-          "price": 99,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
-          "yearlyPrice": 1000,
-          "notes": [
-            "or $1,000/year and save 16%"
-          ],
           "features": [
-            "For Shopify Advanced Plans",
-            "Unlimited Bulk Product Image Uploads",
-            "Match by SKU,Barcode, Title or METAFIELD",
-            "Seamlessly Replace Existing Images",
-            "Personalized Initial Setup Guidance",
-            "Priority Access in Upload Queue",
-            "Tailored, Store Specific Image Matching"
+            "Everything in Starter",
+            "SharePoint / OneDrive",
+            "FTP, FTPS and SFTP",
+            "Collection images",
+            "Product and variant file metafields",
+            "Several accounts per source",
+            "Saved upload presets"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Scheduled folder sync (daily)",
+            "Shopify Flow triggers",
+            "Auto-Upload API and webhooks",
+            "Upload only new files",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Enterprise",
-          "priceText": "$149",
-          "price": 149,
+          "priceText": "$199",
+          "price": 199,
           "interval": "month",
-          "yearlyPrice": 1500,
-          "notes": [
-            "or $1,500/year and save 16%"
-          ],
           "features": [
-            "For Shopify Plus Plans",
-            "Unlimited Bulk Product Image Uploads",
-            "Match by SKU,Barcode, Title or METAFIELD",
-            "Seamlessly Replace Existing Images",
-            "Personalized Initial Setup Guidance",
-            "Priority Access in Upload Queue",
-            "Tailored, Store Specific Image Matching"
+            "Everything in Pro",
+            "Hourly folder sync",
+            "API IP allowlist, signed webhooks",
+            "Onboarding call and setup help",
+            "Custom matching and integrations",
+            "Custom work billed via Shopify"
           ],
           "trial": null,
           "trialDays": 0

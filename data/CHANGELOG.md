@@ -1,5 +1,49 @@
 # Pricing changes
 
+## 2026-12-06T12:19:00+00:00
+
+- New app: CB: Product Bundles BOGO, BYOB (6 plans)
+- App removed from partner page: CB: Product Bundles BOGO, BYOB
+- CB: Volume Discounts, BOGO: name Codebeans Discount Engine Pro -> CB: Volume Discounts, BOGO
+- CB: Volume Discounts, BOGO: new plan 'Enterprise' ($199)
+- CB: Volume Discounts, BOGO: new plan 'Pro' ($49)
+- CB: Volume Discounts, BOGO: new plan 'Free' (Free)
+- CB: Volume Discounts, BOGO: new plan 'Growth' ($24.99)
+- CB: Volume Discounts, BOGO: new plan 'Starter' ($9.99)
+- CB: Volume Discounts, BOGO: plan removed 'Basic'
+- CB: Customer Portal, B2B Forms: name CB B2B Partner Onboard -> CB: Customer Portal, B2B Forms
+- CB: Bulk Image Upload by SKU: name Codebeans Bulk Image Upload -> CB: Bulk Image Upload by SKU
+- CB: Bulk Image Upload by SKU: new plan 'Pro' ($49)
+- CB: Bulk Image Upload by SKU: new plan 'Growth' ($24.99)
+- CB: Bulk Image Upload by SKU: new plan 'Starter' ($9.99)
+- CB: Bulk Image Upload by SKU: plan removed 'Premium'
+- CB: Bulk Image Upload by SKU: plan removed 'Premium PRO'
+- CB: Bulk Image Upload by SKU / Enterprise: priceText '$149' -> '$199'
+- CB: Bulk Image Upload by SKU / Enterprise: yearlyPrice 1500 -> None
+- CB: Bulk Image Upload by SKU / Enterprise: notes ['or $1,500/year and save 16%'] -> None
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'Everything in Pro'
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'Hourly folder sync'
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'API IP allowlist, signed webhooks'
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'Onboarding call and setup help'
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'Custom matching and integrations'
+- CB: Bulk Image Upload by SKU / Enterprise: + feature 'Custom work billed via Shopify'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'For Shopify Plus Plans'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Unlimited Bulk Product Image Uploads'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Match by SKU,Barcode, Title or METAFIELD'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Seamlessly Replace Existing Images'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Personalized Initial Setup Guidance'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Priority Access in Upload Queue'
+- CB: Bulk Image Upload by SKU / Enterprise: - feature 'Tailored, Store Specific Image Matching'
+- CB: Bulk Image Upload by SKU / Free: + feature 'Limited image uploads to try the app'
+- CB: Bulk Image Upload by SKU / Free: + feature 'Google Drive, Dropbox and computer'
+- CB: Bulk Image Upload by SKU / Free: + feature 'All 12 matching rules'
+- CB: Bulk Image Upload by SKU / Free: + feature 'Product and variant images'
+- CB: Bulk Image Upload by SKU / Free: + feature 'Review matches before upload'
+- CB: Bulk Image Upload by SKU / Free: - feature 'Bulk Upload up to 25 images'
+- CB: Bulk Image Upload by SKU / Free: - feature 'Match by SKU,Barcode, Title or METAFIELD'
+- CB: Bulk Image Upload by SKU / Free: - feature 'Seamlessly Replace Existing Images'
+- CB: Bulk Image Upload by SKU / Free: - feature 'Google Drive Integration'
+
 ## 2026-12-05T12:22:48+00:00
 
 - CB: Product Bundles BOGO, BYOB: name Codebeans Discount Engine -> CB: Product Bundles BOGO, BYOB
