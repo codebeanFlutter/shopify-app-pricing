@@ -83,8 +83,11 @@ def parse_plan(card):
     plan = {"name": " ".join(text(name_match.group(1)))}
 
     # Heading: price, interval, and optional notes such as a yearly option or usage notice.
-    heading = card.split('data-pricing-component-target="cardHeadingPrice">', 1)[-1]
-    lines = text(heading.split("</div>", 1)[0])
+    # The attribute may be followed by other attributes (class, ...) depending on the page variant.
+    parts = re.split(r'data-pricing-component-target="cardHeadingPrice"[^>]*>', card, maxsplit=1)
+    if len(parts) < 2:
+        raise ScrapeError(f"plan '{plan['name']}': price heading not found (layout changed?)")
+    lines = text(parts[1].split("</div>", 1)[0])
 
     price_text = lines[0] if lines else ""
     plan["priceText"] = price_text
@@ -115,6 +118,8 @@ def parse_plan(card):
     base = re.search(r'data-plan-base-price="([^"]*)"', card)
     if base and plan["price"] is None:
         plan["price"] = money(base.group(1))
+    if plan["price"] is None:
+        raise ScrapeError(f"plan '{plan['name']}': could not read a price from {price_text[:60]!r}")
 
     features_block = re.search(r'data-test-id="features"[^>]*>(.*?)</ul>', card, re.S)
     plan["features"] = []
@@ -143,8 +148,17 @@ def parse_app(slug, page):
     app["rating"] = rating.get("ratingValue")
     app["reviewCount"] = rating.get("ratingCount", 0)
 
-    currency = re.search(r"billed in ([A-Z]{3})", page)
+    # Shopify localizes prices by visitor IP. Paid plans show the currency code next to the price;
+    # a page with only free plans has none, so fall back to the billing note, then USD.
+    currency = re.search(r'data-test-id="price-currency"[^>]*>\s*([A-Z]{3})\s*<', page) or re.search(
+        r"billed in ([A-Z]{3})", page
+    )
     app["currency"] = currency.group(1) if currency else "USD"
+    if app["currency"] != "USD":
+        raise ScrapeError(
+            f"{slug}: page was served in {app['currency']}, not USD. Shopify localizes by IP, "
+            "so run this from a US network (e.g. the GitHub Actions runner)"
+        )
 
     chunks = page.split("app-details-pricing-plan-card")[1:]
     if not chunks:

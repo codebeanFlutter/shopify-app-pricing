@@ -94,6 +94,13 @@ The workflow requests `contents: write` itself. If its push is ever rejected, se
 }
 ```
 
+## Currency
+
+Shopify localizes prices by the visitor's IP, so a run from outside the US can get pages in
+INR or another currency. The scraper only stores USD, so it fails with `page was served in
+INR, not USD` instead of saving the wrong prices. Run it from a US network; the GitHub
+Actions runner already is one.
+
 ## If it breaks
 
 The scraper depends on the App Store's HTML. If Shopify changes its layout, the run
