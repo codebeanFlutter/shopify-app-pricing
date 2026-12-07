@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-07T06:12:50+00:00",
+  "updatedAt": "2026-12-07T10:47:34+00:00",
   "appCount": 16,
   "apps": [
     {
@@ -78,8 +78,8 @@
         },
         {
           "name": "Scale",
-          "priceText": "$69",
-          "price": 69,
+          "priceText": "$59.99",
+          "price": 59.99,
           "interval": "month",
           "features": [
             "Everything in Pro, plus:",
@@ -1343,8 +1343,8 @@
         },
         {
           "name": "Enterprise",
-          "priceText": "$199",
-          "price": 199,
+          "priceText": "$149",
+          "price": 149,
           "interval": "month",
           "features": [
             "Everything in Pro",

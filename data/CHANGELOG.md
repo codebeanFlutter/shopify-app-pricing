@@ -1,5 +1,10 @@
 # Pricing changes
 
+## 2026-12-07T10:47:34+00:00
+
+- CB: Form Builder & Order Forms / Scale: priceText '$69' -> '$59.99'
+- CB: Bulk Image Upload by SKU / Enterprise: priceText '$199' -> '$149'
+
 ## 2026-12-07T06:12:50+00:00
 
 - CB: Form Builder & Order Forms: name Codebeans Form Builder Pro -> CB: Form Builder & Order Forms
