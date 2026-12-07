@@ -1,5 +1,10 @@
 # Pricing changes
 
+## 2026-12-07T13:56:51+00:00
+
+- App removed from partner page: Shopy Geolocation
+- CB: Bulk Image Upload by SKU / Enterprise: trial None -> '7-day free trial'
+
 ## 2026-12-07T12:50:04+00:00
 
 - CB: Back in Stock & Notify Me: name CB Notifylyst -> CB: Back in Stock & Notify Me
