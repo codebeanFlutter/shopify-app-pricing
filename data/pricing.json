@@ -1,12 +1,12 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-06T12:19:00+00:00",
+  "updatedAt": "2026-12-07T06:12:50+00:00",
   "appCount": 16,
   "apps": [
     {
       "slug": "cb-advance-form-builder",
       "url": "https://apps.shopify.com/cb-advance-form-builder",
-      "name": "Codebeans Form Builder Pro",
+      "name": "CB: Form Builder & Order Forms",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
@@ -17,77 +17,95 @@
           "price": 0,
           "interval": null,
           "features": [
-            "Display form anywhere",
-            "1 form included",
-            "Up to 6 fields",
-            "50 submissions per month",
-            "Google reCAPTCHA protection",
-            "Built-in ticketing system",
-            "Form submission controls & restrictions"
+            "1 form, 12 fields",
+            "40 submissions a month",
+            "Email notifications and autoresponder",
+            "reCAPTCHA and hCaptcha spam protection",
+            "Export and import submissions",
+            "AI form assistant"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Basic",
-          "priceText": "$8.99",
-          "price": 8.99,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "Includes all FREE plan features",
-            "Unlimited forms",
-            "Unlimited fields per form",
-            "Up to 1,000 submissions per month",
-            "Conditional logic fields",
-            "Multi-language support",
-            "Multi-step (wizard-style) forms",
-            "Shopify Flow integration"
+            "Everything in Free, plus:",
+            "Unlimited forms and fields",
+            "1,000 submissions a month",
+            "Conditional logic and multi-step",
+            "File upload and advanced fields",
+            "Multi-language forms, Shopify Flow",
+            "Bulk add-to-cart and CSV order sheet"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advanced",
-          "priceText": "$18.99",
-          "price": 18.99,
+          "name": "Growth",
+          "priceText": "$19",
+          "price": 19,
           "interval": "month",
           "features": [
-            "Includes all Basic plan features",
-            "10K submissions/month",
-            "Advanced fields",
-            "Advanced submissions",
-            "Email & user limits",
-            "Custom SMTP"
+            "Everything in Starter, plus:",
+            "10,000 submissions a month",
+            "Signature, product and matrix fields",
+            "Product, cart and checkout forms",
+            "Customer account forms",
+            "Custom SMTP and form templates"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Plus",
-          "priceText": "$40.99",
-          "price": 40.99,
+          "name": "Pro",
+          "priceText": "$39",
+          "price": 39,
           "interval": "month",
           "features": [
-            "Includes all Advanced plan features",
-            "25K Submissions",
-            "Group level conditional error handling"
+            "Everything in Growth, plus:",
+            "25,000 submissions a month",
+            "Quotes and draft orders",
+            "Quick order grid, 500-row sheets",
+            "Net terms, invoices, tax-exempt",
+            "Order edit and metafield write"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
+          "priceText": "$69",
+          "price": 69,
+          "interval": "month",
+          "features": [
+            "Everything in Pro, plus:",
+            "Unlimited submissions",
+            "B2B and wholesale forms",
+            "Returns and RMA forms",
+            "Unlimited order sheet rows",
+            "MCP access and priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Enterprise",
-          "priceText": "$59.99",
-          "price": 59.99,
+          "priceText": "$199",
+          "price": 199,
           "interval": "month",
           "features": [
-            "Includes all Advanced Plus features",
-            "Unlimited Submissions",
-            "Advanced Support",
-            "Unlimited Space"
+            "Everything in Scale, plus:",
+            "Custom fields and form logic",
+            "Custom ERP or CRM integration",
+            "Dedicated support channel",
+            "New features built for your store"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
@@ -707,65 +725,91 @@
       "currency": "USD",
       "plans": [
         {
-          "name": "Startup",
-          "priceText": "$50",
-          "price": 50,
-          "interval": "month",
-          "yearlyPrice": 500,
-          "notes": [
-            "or $500/year and save 17%"
-          ],
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
           "features": [
-            "Shopify B2B Account Request Form",
-            "Business account approval",
-            "Portal for managing company contacts",
-            "Storefront B2B Form Embed",
-            "Manage Email notifications"
+            "1 registration form",
+            "10 applications a month",
+            "Manual or automatic approval",
+            "Creates B2B companies on approval",
+            "Email notifications"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$19",
+          "price": 19,
+          "interval": "month",
+          "features": [
+            "Unlimited applications",
+            "Unlimited custom forms",
+            "Conditional rules and multi-step forms",
+            "File upload and e-signature fields",
+            "Approval presets and statuses",
+            "CSV bulk import of companies",
+            "Form and email translations"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "Customer portal in customer accounts",
+            "Quick Order by SKU and CSV order pad",
+            "Buyers manage locations and team",
+            "Access requests and buyer permissions",
+            "Shopify Flow triggers"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Pro",
-          "priceText": "$120",
-          "price": 120,
+          "priceText": "$99",
+          "price": 99,
           "interval": "month",
-          "yearlyPrice": 1200,
-          "notes": [
-            "or $1,200/year and save 17%"
-          ],
           "features": [
-            "All features from Startup",
-            "Unlimited CSV bulk import for companies",
-            "Storefront Guest Application Form"
+            "Everything in Growth",
+            "Custom portal pages and Portal Studio",
+            "ERP and API data integrations",
+            "Outgoing webhooks with replay",
+            "Incoming API keys",
+            "Private FTP/SFTP file storage",
+            "Auth0 buyer identity"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advance",
-          "priceText": "$200",
-          "price": 200,
+          "name": "Enterprise",
+          "priceText": "$249",
+          "price": 249,
           "interval": "month",
-          "yearlyPrice": 2000,
-          "notes": [
-            "or $2,000/year and save 17%"
-          ],
           "features": [
-            "All features from Pro",
-            "Customer account representative",
-            "API Integration and Support",
-            "Auth0 Integration"
+            "Everything in Pro",
+            "Custom portal pages built for you",
+            "Custom ERP and CRM connectors",
+            "Guided setup and data migration",
+            "Priority support"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
     {
       "slug": "codebeans-search-engine",
       "url": "https://apps.shopify.com/codebeans-search-engine",
-      "name": "Codebeans Search Engine",
+      "name": "CB: Search & Product Filters",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
@@ -1341,65 +1385,105 @@
     {
       "slug": "shopy-wishlyst",
       "url": "https://apps.shopify.com/shopy-wishlyst",
-      "name": "Codebeans Wishlyst",
+      "name": "CB: Wishlist, Save for Later",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Basic",
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "100 active wishlists",
+            "1 wishlist per shopper",
+            "Guest wishlists, no login needed",
+            "Product, collection and cart buttons",
+            "Share wishlist by link",
+            "Basic insights"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
           "priceText": "$9.99",
           "price": 9.99,
           "interval": "month",
           "features": [
-            "500 Lifetime Wishlist Actions (No reset)",
-            "Simple, code-free setup",
-            "Easy customization",
-            "Share Wishlist via social media",
-            "Basic reports",
-            "Save for later"
+            "1,000 new wishlists a month",
+            "5 wishlists per shopper",
+            "Share wishlist by email",
+            "Automated reminder emails",
+            "Customer list and CSV/Excel export",
+            "Basic insights",
+            "Email support"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Startup",
-          "priceText": "$19.99",
-          "price": 19.99,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
           "features": [
-            "1000 Wishlist Actions/mo",
-            "Automate Wishlist reminders",
-            "Multi-language support",
-            "Share Wishlist via email"
+            "5,000 new wishlists a month",
+            "Unlimited wishlists per shopper",
+            "Price drop and low stock alerts",
+            "2,000 promotion emails a month",
+            "Advanced insights and revenue",
+            "Shopify Flow trigger",
+            "Everything in Starter"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Professional",
-          "priceText": "$59.99",
-          "price": 59.99,
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
           "interval": "month",
           "features": [
-            "10,000 Wishlist actions/mo",
-            "Support for Shopify Plus"
+            "Unlimited wishlists",
+            "10,000 promotion emails a month",
+            "REST API access",
+            "AI / MCP access",
+            "Priority support",
+            "Everything in Growth"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Ultimate",
-          "priceText": "$99.99",
-          "price": 99.99,
+          "name": "Scale",
+          "priceText": "$99",
+          "price": 99,
           "interval": "month",
           "features": [
-            "25,000 Wishlist actions/mo",
-            "REST & Javascript APIs access",
-            "Support for Shopify Plus"
+            "Everything in Pro",
+            "50,000 promotion emails a month",
+            "Custom wishlist page templates",
+            "Priority support"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$199",
+          "price": 199,
+          "interval": "month",
+          "features": [
+            "Everything in Scale",
+            "Unlimited promotion emails",
+            "Custom development on request",
+            "Custom integrations",
+            "Dedicated onboarding"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     }

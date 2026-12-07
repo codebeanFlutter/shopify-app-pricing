@@ -1,5 +1,72 @@
 # Pricing changes
 
+## 2026-12-07T06:12:50+00:00
+
+- CB: Form Builder & Order Forms: name Codebeans Form Builder Pro -> CB: Form Builder & Order Forms
+- CB: Form Builder & Order Forms: new plan 'Pro' ($39)
+- CB: Form Builder & Order Forms: new plan 'Growth' ($19)
+- CB: Form Builder & Order Forms: new plan 'Starter' ($9.99)
+- CB: Form Builder & Order Forms: new plan 'Scale' ($69)
+- CB: Form Builder & Order Forms: plan removed 'Plus'
+- CB: Form Builder & Order Forms: plan removed 'Basic'
+- CB: Form Builder & Order Forms: plan removed 'Advanced'
+- CB: Form Builder & Order Forms / Free: + feature '1 form, 12 fields'
+- CB: Form Builder & Order Forms / Free: + feature '40 submissions a month'
+- CB: Form Builder & Order Forms / Free: + feature 'Email notifications and autoresponder'
+- CB: Form Builder & Order Forms / Free: + feature 'reCAPTCHA and hCaptcha spam protection'
+- CB: Form Builder & Order Forms / Free: + feature 'Export and import submissions'
+- CB: Form Builder & Order Forms / Free: + feature 'AI form assistant'
+- CB: Form Builder & Order Forms / Free: - feature 'Display form anywhere'
+- CB: Form Builder & Order Forms / Free: - feature '1 form included'
+- CB: Form Builder & Order Forms / Free: - feature 'Up to 6 fields'
+- CB: Form Builder & Order Forms / Free: - feature '50 submissions per month'
+- CB: Form Builder & Order Forms / Free: - feature 'Google reCAPTCHA protection'
+- CB: Form Builder & Order Forms / Free: - feature 'Built-in ticketing system'
+- CB: Form Builder & Order Forms / Free: - feature 'Form submission controls & restrictions'
+- CB: Form Builder & Order Forms / Enterprise: priceText '$59.99' -> '$199'
+- CB: Form Builder & Order Forms / Enterprise: trial '3-day free trial' -> '7-day free trial'
+- CB: Form Builder & Order Forms / Enterprise: + feature 'Everything in Scale, plus:'
+- CB: Form Builder & Order Forms / Enterprise: + feature 'Custom fields and form logic'
+- CB: Form Builder & Order Forms / Enterprise: + feature 'Custom ERP or CRM integration'
+- CB: Form Builder & Order Forms / Enterprise: + feature 'Dedicated support channel'
+- CB: Form Builder & Order Forms / Enterprise: + feature 'New features built for your store'
+- CB: Form Builder & Order Forms / Enterprise: - feature 'Includes all Advanced Plus features'
+- CB: Form Builder & Order Forms / Enterprise: - feature 'Unlimited Submissions'
+- CB: Form Builder & Order Forms / Enterprise: - feature 'Advanced Support'
+- CB: Form Builder & Order Forms / Enterprise: - feature 'Unlimited Space'
+- CB: Customer Portal, B2B Forms: new plan 'Free' (Free)
+- CB: Customer Portal, B2B Forms: new plan 'Enterprise' ($249)
+- CB: Customer Portal, B2B Forms: new plan 'Growth' ($49)
+- CB: Customer Portal, B2B Forms: new plan 'Starter' ($19)
+- CB: Customer Portal, B2B Forms: plan removed 'Startup'
+- CB: Customer Portal, B2B Forms: plan removed 'Advance'
+- CB: Customer Portal, B2B Forms / Pro: priceText '$120' -> '$99'
+- CB: Customer Portal, B2B Forms / Pro: yearlyPrice 1200 -> None
+- CB: Customer Portal, B2B Forms / Pro: trial '3-day free trial' -> '7-day free trial'
+- CB: Customer Portal, B2B Forms / Pro: notes ['or $1,200/year and save 17%'] -> None
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Everything in Growth'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Custom portal pages and Portal Studio'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'ERP and API data integrations'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Outgoing webhooks with replay'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Incoming API keys'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Private FTP/SFTP file storage'
+- CB: Customer Portal, B2B Forms / Pro: + feature 'Auth0 buyer identity'
+- CB: Customer Portal, B2B Forms / Pro: - feature 'All features from Startup'
+- CB: Customer Portal, B2B Forms / Pro: - feature 'Unlimited CSV bulk import for companies'
+- CB: Customer Portal, B2B Forms / Pro: - feature 'Storefront Guest Application Form'
+- CB: Search & Product Filters: name Codebeans Search Engine -> CB: Search & Product Filters
+- CB: Wishlist, Save for Later: name Codebeans Wishlyst -> CB: Wishlist, Save for Later
+- CB: Wishlist, Save for Later: new plan 'Free' (Free)
+- CB: Wishlist, Save for Later: new plan 'Enterprise' ($199)
+- CB: Wishlist, Save for Later: new plan 'Pro' ($49)
+- CB: Wishlist, Save for Later: new plan 'Growth' ($24.99)
+- CB: Wishlist, Save for Later: new plan 'Starter' ($9.99)
+- CB: Wishlist, Save for Later: new plan 'Scale' ($99)
+- CB: Wishlist, Save for Later: plan removed 'Basic'
+- CB: Wishlist, Save for Later: plan removed 'Professional'
+- CB: Wishlist, Save for Later: plan removed 'Startup'
+- CB: Wishlist, Save for Later: plan removed 'Ultimate'
+
 ## 2026-12-06T12:19:00+00:00
 
 - New app: CB: Product Bundles BOGO, BYOB (6 plans)
