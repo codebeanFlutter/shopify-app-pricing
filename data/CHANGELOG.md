@@ -1,5 +1,35 @@
 # Pricing changes
 
+## 2026-12-07T12:50:04+00:00
+
+- CB: Back in Stock & Notify Me: name CB Notifylyst -> CB: Back in Stock & Notify Me
+- CB: Back in Stock & Notify Me: new plan 'Free' ($0)
+- CB: Back in Stock & Notify Me: new plan 'Scale' ($99)
+- CB: Back in Stock & Notify Me: new plan 'Growth' ($24.99)
+- CB: Back in Stock & Notify Me: new plan 'Starter' ($9.99)
+- CB: Back in Stock & Notify Me: new plan 'Pro' ($49)
+- CB: Back in Stock & Notify Me: plan removed 'Medium'
+- CB: Back in Stock & Notify Me: plan removed 'Startup'
+- CB: Back in Stock & Notify Me: plan removed 'Small Business'
+- CB: Back in Stock & Notify Me: plan removed 'Developer'
+- CB: Back in Stock & Notify Me: plan removed 'Lite Plan'
+- CB: Back in Stock & Notify Me: plan removed 'Dedicated'
+- CB: Back in Stock & Notify Me / Enterprise: priceText '$99' -> '$199'
+- CB: Back in Stock & Notify Me / Enterprise: trial '5-day free trial' -> '7-day free trial'
+- CB: Back in Stock & Notify Me / Enterprise: + feature 'Everything in Scale'
+- CB: Back in Stock & Notify Me / Enterprise: + feature 'Custom Notify Me form builder'
+- CB: Back in Stock & Notify Me / Enterprise: + feature 'Early access to new features'
+- CB: Back in Stock & Notify Me / Enterprise: + feature 'Dedicated onboarding and support'
+- CB: Back in Stock & Notify Me / Enterprise: + feature 'Custom work billed via Shopify'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'Unlimited Email & Push Notifications'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'WhatsApp & SMS Notifications Pay-Per-Use'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'Multi-Step Campaigns (4 Steps)'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'Notify-me Form Builder (Multi-Language)'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'Advance Customer Analytics & Reports'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'REST API, Shopify Flow & Webhooks'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'AI MCP Integration'
+- CB: Back in Stock & Notify Me / Enterprise: - feature 'Priority Support'
+
 ## 2026-12-07T10:47:34+00:00
 
 - CB: Form Builder & Order Forms / Scale: priceText '$69' -> '$59.99'

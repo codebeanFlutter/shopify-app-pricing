@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-07T10:47:34+00:00",
+  "updatedAt": "2026-12-07T12:50:04+00:00",
   "appCount": 16,
   "apps": [
     {
@@ -961,13 +961,13 @@
     {
       "slug": "notifylyst",
       "url": "https://apps.shopify.com/notifylyst",
-      "name": "CB Notifylyst",
+      "name": "CB: Back in Stock & Notify Me",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Developer",
+          "name": "Free",
           "priceText": "$0",
           "price": 0,
           "interval": "month",
@@ -988,22 +988,22 @@
             }
           ],
           "features": [
-            "20 Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (4 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
+            "50 email & push alerts per month",
+            "Unlimited Notify Me signups",
+            "1-step restock campaigns",
+            "SMS & WhatsApp pay-per-use",
+            "All channels, forms and templates",
+            "Analytics, CSV export and reports",
+            "Shopify Flow, webhooks and REST API",
+            "AI MCP integration"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Lite Plan",
-          "priceText": "$19",
-          "price": 19,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "notes": [
             "Plus usage charges"
@@ -1022,22 +1022,22 @@
             }
           ],
           "features": [
-            "500 Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (2 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
+            "500 email & push alerts per month",
+            "Unlimited Notify Me signups",
+            "2-step restock campaigns",
+            "SMS & WhatsApp pay-per-use",
+            "All channels, forms and templates",
+            "Analytics, CSV export and reports",
+            "Shopify Flow, webhooks and REST API",
+            "AI MCP integration"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Startup",
-          "priceText": "$29",
-          "price": 29,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
           "notes": [
             "Plus usage charges"
@@ -1056,20 +1056,20 @@
             }
           ],
           "features": [
-            "1000 Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (3 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
+            "2,000 email & push alerts per month",
+            "Unlimited Notify Me signups",
+            "3-step restock campaigns",
+            "SMS & WhatsApp pay-per-use",
+            "All channels, forms and templates",
+            "Analytics, CSV export and reports",
+            "Shopify Flow, webhooks and REST API",
+            "AI MCP integration"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Small Business",
+          "name": "Pro",
           "priceText": "$49",
           "price": 49,
           "interval": "month",
@@ -1090,54 +1090,20 @@
             }
           ],
           "features": [
-            "2000 Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (3 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
+            "5,000 email & push alerts per month",
+            "Unlimited Notify Me signups",
+            "4-step restock campaigns",
+            "SMS & WhatsApp pay-per-use",
+            "All channels, forms and templates",
+            "Analytics, CSV export and reports",
+            "Shopify Flow, webhooks and REST API",
+            "Priority support"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Medium",
-          "priceText": "$69",
-          "price": 69,
-          "interval": "month",
-          "notes": [
-            "Plus usage charges"
-          ],
-          "usageCharges": [
-            {
-              "meter_name": "Wallet TOPUP",
-              "billing_scheme_type": "VolumePrice",
-              "charge_as": "COST_PER_UNIT",
-              "tiers": [
-                {
-                  "amount_per_unit": 1.0,
-                  "amount": 0.0
-                }
-              ]
-            }
-          ],
-          "features": [
-            "3500 Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (4 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
-          ],
-          "trial": "5-day free trial",
-          "trialDays": 5
-        },
-        {
-          "name": "Enterprise",
+          "name": "Scale",
           "priceText": "$99",
           "price": 99,
           "interval": "month",
@@ -1158,22 +1124,22 @@
             }
           ],
           "features": [
-            "Unlimited Email & Push Notifications",
-            "WhatsApp & SMS Notifications Pay-Per-Use",
-            "Multi-Step Campaigns (4 Steps)",
-            "Notify-me Form Builder (Multi-Language)",
-            "Advance Customer Analytics & Reports",
-            "REST API, Shopify Flow & Webhooks",
-            "AI MCP Integration",
-            "Priority Support"
+            "Unlimited email & push alerts",
+            "Unlimited Notify Me signups",
+            "4-step restock campaigns",
+            "SMS & WhatsApp pay-per-use",
+            "All channels, forms and templates",
+            "Analytics, CSV export and reports",
+            "Shopify Flow, webhooks and REST API",
+            "Priority support"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Dedicated",
-          "priceText": "$125",
-          "price": 125,
+          "name": "Enterprise",
+          "priceText": "$199",
+          "price": 199,
           "interval": "month",
           "notes": [
             "Plus usage charges"
@@ -1192,12 +1158,14 @@
             }
           ],
           "features": [
-            "Everything in Dedicated",
-            "Notify-me Custom Form Builder",
-            "Early Access Features"
+            "Everything in Scale",
+            "Custom Notify Me form builder",
+            "Early access to new features",
+            "Dedicated onboarding and support",
+            "Custom work billed via Shopify"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
