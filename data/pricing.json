@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-07T13:56:51+00:00",
+  "updatedAt": "2026-12-08T05:52:52+00:00",
   "appCount": 15,
   "apps": [
     {
@@ -112,277 +112,565 @@
     {
       "slug": "cb-advance-shopping-rules",
       "url": "https://apps.shopify.com/cb-advance-shopping-rules",
-      "name": "Codebeans Shipping Rules Pro",
+      "name": "CB: Hide Shipping Methods",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "FREE DEV STORE",
+          "name": "Free",
           "priceText": "Free",
           "price": 0,
           "interval": null,
           "features": [
-            "Free for dev stores",
-            "Free for Shopify Plus sandbox stores"
+            "Hide, rename and sort shipping methods",
+            "Unlimited simple shipping rules",
+            "28 conditions incl. weight and zip",
+            "Add missing shipping methods",
+            "Export and import rules",
+            "Email support"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Basic",
-          "priceText": "$3",
-          "price": 3,
+          "name": "Starter",
+          "priceText": "$4.99",
+          "price": 4.99,
           "interval": "month",
           "features": [
-            "- All Free Plan included",
-            "- Hide by cart total, country, discount",
-            "- Hide by products and weight",
-            "- Hide by customer tag and total spent",
-            "- Hide by cart currency",
-            "- Premium support"
+            "Everything in Free",
+            "Country and Market organizers",
+            "Customer tag and company organizers",
+            "Different methods per zone"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advanced",
-          "priceText": "$5",
-          "price": 5,
+          "name": "Growth",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "- All Premium Plan included",
-            "- Hide Rates by condition",
-            "- Sort Rates by condition",
-            "- Rename Rates by condition",
-            "- Support multiple conditions at once",
-            "- Premium support"
+            "Everything in Starter",
+            "Advanced rules, 5 conditions each",
+            "AND/OR logic across 5 rule inputs",
+            "38 advanced conditions",
+            "Date, market and discount rules",
+            "Live chat support"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Ultimate",
-          "priceText": "$7",
-          "price": 7,
+          "name": "Pro",
+          "priceText": "$19.99",
+          "price": 19.99,
           "interval": "month",
           "features": [
-            "- All Advanced Plan included",
-            "- Create Shipping Rates by condition",
-            "- Show Rates based on conditions",
-            "- Support multiple rates at once",
-            "- Premium support"
+            "Everything in Growth",
+            "Dynamic shipping rates",
+            "Fixed or percentage rates",
+            "46 rate conditions incl. weight",
+            "Origin and destination rules",
+            "Priority support"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Custom conditions built for you",
+            "Setup of your rules by us",
+            "Dedicated support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
     {
       "slug": "cb-customer-cart-manager",
       "url": "https://apps.shopify.com/cb-customer-cart-manager",
-      "name": "CB Customer Cart Manager",
+      "name": "CB: Live Carts & Draft Orders",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Free to install",
+          "name": "Free",
           "priceText": "Free",
           "price": 0,
           "interval": null,
           "features": [
-            "Configure and test in testing mode",
-            "Test everything before going live",
-            "Zoom/Email/Chat support"
+            "100 tracked carts a month",
+            "30-day cart history",
+            "Live carts and Cart IDs",
+            "Real-time activity feed",
+            "Classic cart support widget",
+            "3 draft orders a month",
+            "1 active fee",
+            "Email notifications"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Basic",
-          "priceText": "$8.99",
-          "price": 8.99,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
-          "features": [
-            "Convert carts into draft orders",
-            "Real-time activity feed",
-            "Cart widgets for quick actions",
-            "Exit-intent popups",
-            "Track up to 500 carts per month",
-            "14-day cart history",
-            "Cart performance analytics"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Extra Carts",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 5.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Free",
+            "500 tracked carts a month",
+            "60-day cart history",
+            "25 draft orders a month",
+            "Premium widget templates",
+            "Timed and exit-intent popups",
+            "Cart analytics",
+            "5 active fees"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advanced",
-          "priceText": "$37.99",
-          "price": 37.99,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
-          "features": [
-            "All Basic Features",
-            "View and Edit cart attributes",
-            "Create Draft Order with Line Attributes",
-            "Advanced cart analytics",
-            "2.5K carts included+Further $8/500 Cart",
-            "60-day cart history"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Extra Carts",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 5.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Starter",
+            "2,500 tracked carts a month",
+            "90-day cart history",
+            "100 draft orders a month",
+            "View and edit cart attributes",
+            "10 active fees",
+            "Fee revenue analytics",
+            "AI assistant (MCP) access"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Extra Carts",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 5.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Growth",
+            "7,500 tracked carts a month",
+            "180-day cart history",
+            "Unlimited draft orders",
+            "20 active fees",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Extra Carts",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 5.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Pro",
+            "25,000 tracked carts a month",
+            "1-year cart history",
+            "Higher AI assistant limits"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Enterprise",
-          "priceText": "$87.99",
-          "price": 87.99,
+          "priceText": "$199",
+          "price": 199,
           "interval": "month",
           "features": [
-            "Predictable pricing for higher volumes",
-            "90-day cart history",
-            "Dedicated onboarding support",
-            "Priority support",
-            "Improved overage rates",
-            "7K carts included + Further $5/500 Cart"
+            "Everything in Scale",
+            "Unlimited tracked carts",
+            "2-year cart history",
+            "Dedicated onboarding"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
     {
       "slug": "cb-gift-registry",
       "url": "https://apps.shopify.com/cb-gift-registry",
-      "name": "Codebeans Gift Registry",
+      "name": "CB: Wedding & Gift Registry",
       "rating": 5.0,
       "reviewCount": 3,
       "currency": "USD",
       "plans": [
         {
-          "name": "Basic",
-          "priceText": "$9",
-          "price": 9,
-          "interval": "month",
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
           "features": [
-            "5 free registries",
-            "Customizable styling",
-            "Social media sharing",
-            "Email notifications"
+            "5 active registries",
+            "50 items per registry",
+            "Group gifting",
+            "Share link and QR code",
+            "Find a Registry search",
+            "50 emails a month"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": null,
+          "trialDays": 0
         },
         {
-          "name": "Startup",
-          "priceText": "$15",
-          "price": 15,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
           "features": [
-            "Basic features, plus:",
-            "25 free registries",
-            "Password-protected registries",
+            "Everything in Free",
+            "25 active registries",
+            "100 items per registry",
+            "Private and password registries",
+            "Gift messages",
+            "Custom event types",
             "Email sharing",
-            "Premium Support"
+            "250 emails a month"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Professional",
-          "priceText": "$30",
-          "price": 30,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
-          "features": [
-            "Startup features, plus:",
-            "50 free registries",
-            "Customizable content",
-            "Stock tracking and warnings"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Starter",
+            "75 active registries",
+            "200 items per registry",
+            "Donation registries with goals",
+            "Purchase and stock tracking",
+            "Email editor, logo and colors",
+            "Reminders, auto close, storefront text",
+            "1,000 emails a month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Ultimate",
-          "priceText": "$40",
-          "price": 40,
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
           "interval": "month",
-          "features": [
-            "Professional features, plus:",
-            "100 free registries",
-            "Custom line item property tracking",
-            "API access for custom integrations",
-            "Full Shopify Flow support for automation"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Growth",
+            "150 active registries",
+            "500 items per registry",
+            "Custom SMTP sender",
+            "AI assistant (MCP) access",
+            "2,500 emails a month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Gold",
+          "name": "Pro Plus",
+          "priceText": "$60",
+          "price": 60,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Pro",
+            "250 active registries",
+            "750 items per registry",
+            "4,000 emails a month",
+            "More AI assistant tokens"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
           "priceText": "$99",
           "price": 99,
           "interval": "month",
-          "features": [
-            "Ultimate features, plus:",
-            "250 free registries"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": null,
-          "trialDays": 0
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Pro Plus",
+            "500 active registries",
+            "1,000 items per registry",
+            "5,000 emails a month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Platinum",
+          "name": "Scale Plus",
           "priceText": "$129",
           "price": 129,
           "interval": "month",
-          "features": [
-            "Everything in Gold Plus",
-            "Unlimited Registry"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": null,
-          "trialDays": 0
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Scale",
+            "1,000 active registries",
+            "1,500 items per registry",
+            "7,500 emails a month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$199",
+          "price": 199,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Email Wallet Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Everything in Scale Plus",
+            "Unlimited active registries",
+            "2,000 items per registry",
+            "10,000 emails a month",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
     {
       "slug": "cb-order-status-manager",
       "url": "https://apps.shopify.com/cb-order-status-manager",
-      "name": "CB Order Status Manager",
+      "name": "CB: Custom Order Status",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Basic",
-          "priceText": "$19",
-          "price": 19,
-          "interval": "month",
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
           "features": [
-            "Unlimited statuses",
-            "300 Active orders/month",
-            "100% customizable emails",
-            "Branded order lookup form",
-            "Embed status on order lookup page",
-            "Bulk update orders",
-            "Flows"
+            "50 tracked orders a month",
+            "Unlimited custom statuses",
+            "Status tags and order filters",
+            "Order status history",
+            "Customer status emails",
+            "Order Status button in theme",
+            "Customer account status block"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": null,
+          "trialDays": 0
         },
         {
-          "name": "Advanced",
-          "priceText": "$29",
-          "price": 29,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "1,000 Active orders/month",
-            "User accounts",
-            "Email from your domain",
-            "API",
-            "Webhooks",
-            "Multi language notification templates",
-            "Flows"
+            "Everything in Free",
+            "500 tracked orders a month",
+            "Bulk status update",
+            "Custom HTML email template",
+            "Extra email per status",
+            "Order PDF download",
+            "Due dates and order notes"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$19.99",
+          "price": 19.99,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "2,000 tracked orders a month",
+            "Shopify Flow trigger and action",
+            "My Orders status page",
+            "Timeline comments on orders"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Pro",
@@ -390,33 +678,28 @@
           "price": 39,
           "interval": "month",
           "features": [
-            "3,000 Active orders/month",
-            "User accounts",
-            "Email from your domain",
-            "API",
-            "Webhooks",
-            "Multi language notification templates",
-            "Flows"
+            "Everything in Growth",
+            "5,000 tracked orders a month",
+            "REST API with API key",
+            "Custom div theme placement",
+            "Priority support"
           ],
-          "trial": null,
-          "trialDays": 0
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Enterprise",
-          "priceText": "$59",
-          "price": 59,
+          "priceText": "$99",
+          "price": 99,
           "interval": "month",
           "features": [
-            "5,000 Active orders/month",
-            "User accounts",
-            "Email from your domain",
-            "API",
-            "Webhooks",
-            "Multi language notification templates",
-            "Flows"
+            "Everything in Pro",
+            "Unlimited tracked orders",
+            "ERP and custom integrations",
+            "Dedicated onboarding"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
@@ -525,29 +808,86 @@
     {
       "slug": "codebeans-checkout-rules-pro",
       "url": "https://apps.shopify.com/codebeans-checkout-rules-pro",
-      "name": "CB Checkout Rules",
+      "name": "CB: Checkout Validation Rules",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Pro Plan",
-          "priceText": "$12.50",
-          "price": 12.5,
-          "interval": "month",
-          "yearlyPrice": 120,
-          "notes": [
-            "or $120/year and save 20%"
-          ],
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
           "features": [
-            "Manage your Checkout Favicon Profiles",
-            "Upload or Replace Your Checkout Favicon",
-            "Checkout Favicon Preview",
-            "Upload Favicon Images By URL or File",
-            "Checkout Validation Rules"
+            "10 ready-made validation rules",
+            "Block P.O. boxes, require house no.",
+            "VAT, phone and tax ID checks",
+            "Character, keyword and regex rules",
+            "Safe test mode before going live",
+            "Checkout favicon (Plus stores)",
+            "Email support"
           ],
           "trial": null,
           "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$4.99",
+          "price": 4.99,
+          "interval": "month",
+          "features": [
+            "Everything in Free",
+            "5 custom rules",
+            "Condition Sets 1 and 2",
+            "Error messages in 2 languages",
+            "Import and export rules"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$9.99",
+          "price": 9.99,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "25 custom rules",
+            "Condition Set 3: B2B and history",
+            "Error messages in 5 languages",
+            "Analytics of blocked checkouts"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$19.99",
+          "price": 19.99,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Unlimited custom rules",
+            "Condition Set 4: products, plans",
+            "Error messages in every language",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Custom rules built for you",
+            "Setup of your rules by us",
+            "Dedicated support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },
@@ -719,7 +1059,7 @@
     {
       "slug": "codebeans-onboard-b2b",
       "url": "https://apps.shopify.com/codebeans-onboard-b2b",
-      "name": "CB: Customer Portal, B2B Forms",
+      "name": "CB: Wholesale Portal B2B & D2C",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
@@ -1172,68 +1512,85 @@
     {
       "slug": "shopy-advance-payment-rules",
       "url": "https://apps.shopify.com/shopy-advance-payment-rules",
-      "name": "Codebeans Payment Rules Pro",
+      "name": "CB: Hide Payment Methods",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "FREE DEV STORE",
+          "name": "Free",
           "priceText": "Free",
           "price": 0,
           "interval": null,
           "features": [
-            "Free for dev stores",
-            "Free for Shopify Plus sandbox stores",
-            "- 5 customized rules",
-            "- Hide unlimited payments",
-            "- Hide by cart total",
-            "- Hide by country"
+            "Hide, rename and sort payment methods",
+            "Unlimited simple payment rules",
+            "24 conditions incl. weekday range",
+            "Insert missing payment methods",
+            "Export and import rules",
+            "Email support"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Basic",
-          "priceText": "$3",
-          "price": 3,
+          "name": "Starter",
+          "priceText": "$4.99",
+          "price": 4.99,
           "interval": "month",
           "features": [
-            "- All Free Plan included",
-            "- Hide by cart total, country, discount",
-            "- Hide by products & weight",
-            "- Hide by customer tag and total spent",
-            "- Hide by shipping and cart currency"
+            "Everything in Free",
+            "Country and Market organizers",
+            "Customer tag and company organizers",
+            "Different methods per zone"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advanced",
-          "priceText": "$5",
-          "price": 5,
+          "name": "Growth",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
           "features": [
-            "- All Premium Plan Included",
-            "- Hide by multiple conditions at once",
-            "- Conditions with AND/OR logic",
-            "- Live Chat Support"
+            "Everything in Starter",
+            "Advanced rules, 5 conditions each",
+            "AND/OR logic, True/False triggers",
+            "29 advanced conditions",
+            "Live chat support"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Ultimate",
-          "priceText": "$7",
-          "price": 7,
+          "name": "Pro",
+          "priceText": "$19.99",
+          "price": 19.99,
           "interval": "month",
           "features": [
-            "- All Advanced Plan Included",
-            "- Country Mapper",
-            "- Live Chat Support"
+            "Everything in Growth",
+            "B2B payment methods",
+            "Credit-limit check on your API",
+            "Payment terms per method",
+            "Thank-you page messages",
+            "Priority support"
           ],
-          "trial": "5-day free trial",
-          "trialDays": 5
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Custom conditions built for you",
+            "Setup of your rules by us",
+            "Dedicated support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },

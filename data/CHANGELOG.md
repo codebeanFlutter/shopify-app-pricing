@@ -1,5 +1,104 @@
 # Pricing changes
 
+## 2026-12-08T05:52:52+00:00
+
+- CB: Hide Shipping Methods: name Codebeans Shipping Rules Pro -> CB: Hide Shipping Methods
+- CB: Hide Shipping Methods: new plan 'Enterprise' ($99)
+- CB: Hide Shipping Methods: new plan 'Pro' ($19.99)
+- CB: Hide Shipping Methods: new plan 'Free' (Free)
+- CB: Hide Shipping Methods: new plan 'Starter' ($4.99)
+- CB: Hide Shipping Methods: new plan 'Growth' ($9.99)
+- CB: Hide Shipping Methods: plan removed 'Ultimate'
+- CB: Hide Shipping Methods: plan removed 'FREE DEV STORE'
+- CB: Hide Shipping Methods: plan removed 'Basic'
+- CB: Hide Shipping Methods: plan removed 'Advanced'
+- CB: Live Carts & Draft Orders: name CB Customer Cart Manager -> CB: Live Carts & Draft Orders
+- CB: Live Carts & Draft Orders: new plan 'Scale' ($99)
+- CB: Live Carts & Draft Orders: new plan 'Pro' ($49)
+- CB: Live Carts & Draft Orders: new plan 'Free' (Free)
+- CB: Live Carts & Draft Orders: new plan 'Starter' ($9.99)
+- CB: Live Carts & Draft Orders: new plan 'Growth' ($24.99)
+- CB: Live Carts & Draft Orders: plan removed 'Basic'
+- CB: Live Carts & Draft Orders: plan removed 'Advanced'
+- CB: Live Carts & Draft Orders: plan removed 'Free to install'
+- CB: Live Carts & Draft Orders / Enterprise: priceText '$87.99' -> '$199'
+- CB: Live Carts & Draft Orders / Enterprise: trial '3-day free trial' -> '7-day free trial'
+- CB: Live Carts & Draft Orders / Enterprise: + feature 'Everything in Scale'
+- CB: Live Carts & Draft Orders / Enterprise: + feature 'Unlimited tracked carts'
+- CB: Live Carts & Draft Orders / Enterprise: + feature '2-year cart history'
+- CB: Live Carts & Draft Orders / Enterprise: + feature 'Dedicated onboarding'
+- CB: Live Carts & Draft Orders / Enterprise: - feature 'Predictable pricing for higher volumes'
+- CB: Live Carts & Draft Orders / Enterprise: - feature '90-day cart history'
+- CB: Live Carts & Draft Orders / Enterprise: - feature 'Dedicated onboarding support'
+- CB: Live Carts & Draft Orders / Enterprise: - feature 'Priority support'
+- CB: Live Carts & Draft Orders / Enterprise: - feature 'Improved overage rates'
+- CB: Live Carts & Draft Orders / Enterprise: - feature '7K carts included + Further $5/500 Cart'
+- CB: Wedding & Gift Registry: name Codebeans Gift Registry -> CB: Wedding & Gift Registry
+- CB: Wedding & Gift Registry: new plan 'Enterprise' ($199)
+- CB: Wedding & Gift Registry: new plan 'Scale Plus' ($129)
+- CB: Wedding & Gift Registry: new plan 'Starter' ($9.99)
+- CB: Wedding & Gift Registry: new plan 'Pro' ($49)
+- CB: Wedding & Gift Registry: new plan 'Scale' ($99)
+- CB: Wedding & Gift Registry: new plan 'Pro Plus' ($60)
+- CB: Wedding & Gift Registry: new plan 'Free' (Free)
+- CB: Wedding & Gift Registry: new plan 'Growth' ($24.99)
+- CB: Wedding & Gift Registry: plan removed 'Ultimate'
+- CB: Wedding & Gift Registry: plan removed 'Gold'
+- CB: Wedding & Gift Registry: plan removed 'Startup'
+- CB: Wedding & Gift Registry: plan removed 'Platinum'
+- CB: Wedding & Gift Registry: plan removed 'Basic'
+- CB: Wedding & Gift Registry: plan removed 'Professional'
+- CB: Custom Order Status: name CB Order Status Manager -> CB: Custom Order Status
+- CB: Custom Order Status: new plan 'Free' (Free)
+- CB: Custom Order Status: new plan 'Starter' ($9.99)
+- CB: Custom Order Status: new plan 'Growth' ($19.99)
+- CB: Custom Order Status: plan removed 'Advanced'
+- CB: Custom Order Status: plan removed 'Basic'
+- CB: Custom Order Status / Enterprise: priceText '$59' -> '$99'
+- CB: Custom Order Status / Enterprise: trial '3-day free trial' -> '7-day free trial'
+- CB: Custom Order Status / Enterprise: + feature 'Everything in Pro'
+- CB: Custom Order Status / Enterprise: + feature 'Unlimited tracked orders'
+- CB: Custom Order Status / Enterprise: + feature 'ERP and custom integrations'
+- CB: Custom Order Status / Enterprise: + feature 'Dedicated onboarding'
+- CB: Custom Order Status / Enterprise: - feature '5,000 Active orders/month'
+- CB: Custom Order Status / Enterprise: - feature 'User accounts'
+- CB: Custom Order Status / Enterprise: - feature 'Email from your domain'
+- CB: Custom Order Status / Enterprise: - feature 'API'
+- CB: Custom Order Status / Enterprise: - feature 'Webhooks'
+- CB: Custom Order Status / Enterprise: - feature 'Multi language notification templates'
+- CB: Custom Order Status / Enterprise: - feature 'Flows'
+- CB: Custom Order Status / Pro: trial None -> '7-day free trial'
+- CB: Custom Order Status / Pro: + feature 'Everything in Growth'
+- CB: Custom Order Status / Pro: + feature '5,000 tracked orders a month'
+- CB: Custom Order Status / Pro: + feature 'REST API with API key'
+- CB: Custom Order Status / Pro: + feature 'Custom div theme placement'
+- CB: Custom Order Status / Pro: + feature 'Priority support'
+- CB: Custom Order Status / Pro: - feature '3,000 Active orders/month'
+- CB: Custom Order Status / Pro: - feature 'User accounts'
+- CB: Custom Order Status / Pro: - feature 'Email from your domain'
+- CB: Custom Order Status / Pro: - feature 'API'
+- CB: Custom Order Status / Pro: - feature 'Webhooks'
+- CB: Custom Order Status / Pro: - feature 'Multi language notification templates'
+- CB: Custom Order Status / Pro: - feature 'Flows'
+- CB: Checkout Validation Rules: name CB Checkout Rules -> CB: Checkout Validation Rules
+- CB: Checkout Validation Rules: new plan 'Enterprise' ($99)
+- CB: Checkout Validation Rules: new plan 'Pro' ($19.99)
+- CB: Checkout Validation Rules: new plan 'Free' (Free)
+- CB: Checkout Validation Rules: new plan 'Starter' ($4.99)
+- CB: Checkout Validation Rules: new plan 'Growth' ($9.99)
+- CB: Checkout Validation Rules: plan removed 'Pro Plan'
+- CB: Wholesale Portal B2B & D2C: name CB: Customer Portal, B2B Forms -> CB: Wholesale Portal B2B & D2C
+- CB: Hide Payment Methods: name Codebeans Payment Rules Pro -> CB: Hide Payment Methods
+- CB: Hide Payment Methods: new plan 'Enterprise' ($99)
+- CB: Hide Payment Methods: new plan 'Pro' ($19.99)
+- CB: Hide Payment Methods: new plan 'Free' (Free)
+- CB: Hide Payment Methods: new plan 'Starter' ($4.99)
+- CB: Hide Payment Methods: new plan 'Growth' ($9.99)
+- CB: Hide Payment Methods: plan removed 'Ultimate'
+- CB: Hide Payment Methods: plan removed 'FREE DEV STORE'
+- CB: Hide Payment Methods: plan removed 'Basic'
+- CB: Hide Payment Methods: plan removed 'Advanced'
+
 ## 2026-12-07T13:56:51+00:00
 
 - App removed from partner page: Shopy Geolocation
