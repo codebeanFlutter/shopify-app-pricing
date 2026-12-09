@@ -1,114 +1,8 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-08T05:52:52+00:00",
+  "updatedAt": "2026-12-09T17:08:28+00:00",
   "appCount": 15,
   "apps": [
-    {
-      "slug": "cb-advance-form-builder",
-      "url": "https://apps.shopify.com/cb-advance-form-builder",
-      "name": "CB: Form Builder & Order Forms",
-      "rating": 5.0,
-      "reviewCount": 2,
-      "currency": "USD",
-      "plans": [
-        {
-          "name": "Free",
-          "priceText": "Free",
-          "price": 0,
-          "interval": null,
-          "features": [
-            "1 form, 12 fields",
-            "40 submissions a month",
-            "Email notifications and autoresponder",
-            "reCAPTCHA and hCaptcha spam protection",
-            "Export and import submissions",
-            "AI form assistant"
-          ],
-          "trial": null,
-          "trialDays": 0
-        },
-        {
-          "name": "Starter",
-          "priceText": "$9.99",
-          "price": 9.99,
-          "interval": "month",
-          "features": [
-            "Everything in Free, plus:",
-            "Unlimited forms and fields",
-            "1,000 submissions a month",
-            "Conditional logic and multi-step",
-            "File upload and advanced fields",
-            "Multi-language forms, Shopify Flow",
-            "Bulk add-to-cart and CSV order sheet"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Growth",
-          "priceText": "$19",
-          "price": 19,
-          "interval": "month",
-          "features": [
-            "Everything in Starter, plus:",
-            "10,000 submissions a month",
-            "Signature, product and matrix fields",
-            "Product, cart and checkout forms",
-            "Customer account forms",
-            "Custom SMTP and form templates"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Pro",
-          "priceText": "$39",
-          "price": 39,
-          "interval": "month",
-          "features": [
-            "Everything in Growth, plus:",
-            "25,000 submissions a month",
-            "Quotes and draft orders",
-            "Quick order grid, 500-row sheets",
-            "Net terms, invoices, tax-exempt",
-            "Order edit and metafield write"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Scale",
-          "priceText": "$59.99",
-          "price": 59.99,
-          "interval": "month",
-          "features": [
-            "Everything in Pro, plus:",
-            "Unlimited submissions",
-            "B2B and wholesale forms",
-            "Returns and RMA forms",
-            "Unlimited order sheet rows",
-            "MCP access and priority support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Enterprise",
-          "priceText": "$199",
-          "price": 199,
-          "interval": "month",
-          "features": [
-            "Everything in Scale, plus:",
-            "Custom fields and form logic",
-            "Custom ERP or CRM integration",
-            "Dedicated support channel",
-            "New features built for your store"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        }
-      ]
-    },
     {
       "slug": "cb-advance-shopping-rules",
       "url": "https://apps.shopify.com/cb-advance-shopping-rules",
@@ -189,6 +83,96 @@
             "Custom conditions built for you",
             "Setup of your rules by us",
             "Dedicated support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        }
+      ]
+    },
+    {
+      "slug": "cb-bulk-image-upload",
+      "url": "https://apps.shopify.com/cb-bulk-image-upload",
+      "name": "CB: Bulk Image Upload by SKU",
+      "rating": 5.0,
+      "reviewCount": 2,
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "Limited image uploads to try the app",
+            "Google Drive, Dropbox and computer",
+            "All 12 matching rules",
+            "Product and variant images",
+            "Review matches before upload"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
+          "interval": "month",
+          "features": [
+            "Unlimited image uploads",
+            "Google Drive, Dropbox and computer",
+            "All 12 matching rules",
+            "Product and variant images",
+            "Auto alt text and resizing",
+            "Excel export and email reports"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "SharePoint / OneDrive",
+            "FTP, FTPS and SFTP",
+            "Collection images",
+            "Product and variant file metafields",
+            "Several accounts per source",
+            "Saved upload presets"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Scheduled folder sync (daily)",
+            "Shopify Flow triggers",
+            "Auto-Upload API and webhooks",
+            "Upload only new files",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$149",
+          "price": 149,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Hourly folder sync",
+            "API IP allowlist, signed webhooks",
+            "Onboarding call and setup help",
+            "Custom matching and integrations",
+            "Custom work billed via Shopify"
           ],
           "trial": "7-day free trial",
           "trialDays": 7
@@ -361,6 +345,112 @@
             "Unlimited tracked carts",
             "2-year cart history",
             "Dedicated onboarding"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        }
+      ]
+    },
+    {
+      "slug": "cb-form-builder",
+      "url": "https://apps.shopify.com/cb-form-builder",
+      "name": "CB: Form Builder & Order Forms",
+      "rating": 5.0,
+      "reviewCount": 2,
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "1 form, 12 fields",
+            "40 submissions a month",
+            "Email notifications and autoresponder",
+            "reCAPTCHA and hCaptcha spam protection",
+            "Export and import submissions",
+            "AI form assistant"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
+          "interval": "month",
+          "features": [
+            "Everything in Free, plus:",
+            "Unlimited forms and fields",
+            "1,000 submissions a month",
+            "Conditional logic and multi-step",
+            "File upload and advanced fields",
+            "Multi-language forms, Shopify Flow",
+            "Bulk add-to-cart and CSV order sheet"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$19",
+          "price": 19,
+          "interval": "month",
+          "features": [
+            "Everything in Starter, plus:",
+            "10,000 submissions a month",
+            "Signature, product and matrix fields",
+            "Product, cart and checkout forms",
+            "Customer account forms",
+            "Custom SMTP and form templates"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$39",
+          "price": 39,
+          "interval": "month",
+          "features": [
+            "Everything in Growth, plus:",
+            "25,000 submissions a month",
+            "Quotes and draft orders",
+            "Quick order grid, 500-row sheets",
+            "Net terms, invoices, tax-exempt",
+            "Order edit and metafield write"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
+          "priceText": "$59.99",
+          "price": 59.99,
+          "interval": "month",
+          "features": [
+            "Everything in Pro, plus:",
+            "Unlimited submissions",
+            "B2B and wholesale forms",
+            "Returns and RMA forms",
+            "Unlimited order sheet rows",
+            "MCP access and priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$199",
+          "price": 199,
+          "interval": "month",
+          "features": [
+            "Everything in Scale, plus:",
+            "Custom fields and form logic",
+            "Custom ERP or CRM integration",
+            "Dedicated support channel",
+            "New features built for your store"
           ],
           "trial": "7-day free trial",
           "trialDays": 7
@@ -1588,96 +1678,6 @@
             "Custom conditions built for you",
             "Setup of your rules by us",
             "Dedicated support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        }
-      ]
-    },
-    {
-      "slug": "shopy-bulk-image-upload",
-      "url": "https://apps.shopify.com/shopy-bulk-image-upload",
-      "name": "CB: Bulk Image Upload by SKU",
-      "rating": 5.0,
-      "reviewCount": 2,
-      "currency": "USD",
-      "plans": [
-        {
-          "name": "Free",
-          "priceText": "Free",
-          "price": 0,
-          "interval": null,
-          "features": [
-            "Limited image uploads to try the app",
-            "Google Drive, Dropbox and computer",
-            "All 12 matching rules",
-            "Product and variant images",
-            "Review matches before upload"
-          ],
-          "trial": null,
-          "trialDays": 0
-        },
-        {
-          "name": "Starter",
-          "priceText": "$9.99",
-          "price": 9.99,
-          "interval": "month",
-          "features": [
-            "Unlimited image uploads",
-            "Google Drive, Dropbox and computer",
-            "All 12 matching rules",
-            "Product and variant images",
-            "Auto alt text and resizing",
-            "Excel export and email reports"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Growth",
-          "priceText": "$24.99",
-          "price": 24.99,
-          "interval": "month",
-          "features": [
-            "Everything in Starter",
-            "SharePoint / OneDrive",
-            "FTP, FTPS and SFTP",
-            "Collection images",
-            "Product and variant file metafields",
-            "Several accounts per source",
-            "Saved upload presets"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Pro",
-          "priceText": "$49",
-          "price": 49,
-          "interval": "month",
-          "features": [
-            "Everything in Growth",
-            "Scheduled folder sync (daily)",
-            "Shopify Flow triggers",
-            "Auto-Upload API and webhooks",
-            "Upload only new files",
-            "Priority support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Enterprise",
-          "priceText": "$149",
-          "price": 149,
-          "interval": "month",
-          "features": [
-            "Everything in Pro",
-            "Hourly folder sync",
-            "API IP allowlist, signed webhooks",
-            "Onboarding call and setup help",
-            "Custom matching and integrations",
-            "Custom work billed via Shopify"
           ],
           "trial": "7-day free trial",
           "trialDays": 7

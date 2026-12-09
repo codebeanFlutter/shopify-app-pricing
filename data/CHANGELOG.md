@@ -1,5 +1,12 @@
 # Pricing changes
 
+## 2026-12-09T17:08:28+00:00
+
+- New app: CB: Bulk Image Upload by SKU (5 plans)
+- New app: CB: Form Builder & Order Forms (6 plans)
+- App removed from partner page: CB: Form Builder & Order Forms
+- App removed from partner page: CB: Bulk Image Upload by SKU
+
 ## 2026-12-08T05:52:52+00:00
 
 - CB: Hide Shipping Methods: name Codebeans Shipping Rules Pro -> CB: Hide Shipping Methods
