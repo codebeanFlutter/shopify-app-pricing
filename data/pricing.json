@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-09T17:08:28+00:00",
+  "updatedAt": "2026-12-10T13:17:14+00:00",
   "appCount": 15,
   "apps": [
     {
@@ -1068,81 +1068,198 @@
     {
       "slug": "codebeans-geolocation",
       "url": "https://apps.shopify.com/codebeans-geolocation",
-      "name": "Codebeans Geolocation",
+      "name": "CB: Store Locator, Geolocation",
       "rating": 5.0,
       "reviewCount": 2,
       "currency": "USD",
       "plans": [
         {
-          "name": "Free to install",
-          "priceText": "Free",
+          "name": "Free",
+          "priceText": "$0",
           "price": 0,
-          "interval": null,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
           "features": [
-            "Configure and test in testing mode",
-            "Test everything before going live",
-            "Priority Email & Chat Support"
+            "10 store locations",
+            "OpenStreetMap maps",
+            "Map, list, search and filters",
+            "SEO store pages and sitemap",
+            "Forms with steps and rules",
+            "100 form emails per month"
           ],
           "trial": null,
           "trialDays": 0
         },
         {
-          "name": "Lite",
-          "priceText": "$9",
-          "price": 9,
+          "name": "Starter",
+          "priceText": "$9.99",
+          "price": 9.99,
           "interval": "month",
-          "features": [
-            "Up to 100 store locations",
-            "Bulk locations import",
-            "Address Autocomplete via OpenStreetMap",
-            "Map Picker for Exact Delivery Location",
-            "Fully Customized Modal, Markers & Colors",
-            "Priority Email & Chat Support"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": null,
-          "trialDays": 0
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "100 store locations",
+            "Google Maps or OpenStreetMap",
+            "Map, list, search and filters",
+            "SEO store pages and sitemap",
+            "Forms with steps and rules",
+            "CSV import and export",
+            "1,000 form emails per month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Basic",
-          "priceText": "$20",
-          "price": 20,
+          "name": "Growth",
+          "priceText": "$24.99",
+          "price": 24.99,
           "interval": "month",
-          "features": [
-            "Everything in Lite +",
-            "Smart Google Maps Address Autocomplete",
-            "Native Shopify Plus Checkout Extension",
-            "Automatic Location Detection",
-            "Up to 1,000 store locations",
-            "Priority Email & Chat Support"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "1,000 store locations",
+            "Everything in Starter",
+            "Checkout autocomplete (Plus)",
+            "Delivery location check (Plus)",
+            "5,000 form emails per month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
-          "name": "Advance",
-          "priceText": "$30",
-          "price": 30,
+          "name": "Pro",
+          "priceText": "$49",
+          "price": 49,
           "interval": "month",
-          "features": [
-            "Everything in basic +",
-            "Up to 2,000 store locations",
-            "Priority Email & Chat Support"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": "3-day free trial",
-          "trialDays": 3
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "5,000 store locations",
+            "Everything in Growth",
+            "Scheduled API store import",
+            "Custom store layouts, CSS and JS",
+            "20,000 form emails per month"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Scale",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "notes": [
+            "Plus usage charges"
+          ],
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "20,000 store locations",
+            "Everything in Pro",
+            "50,000 form emails per month",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         },
         {
           "name": "Enterprise",
-          "priceText": "$40",
-          "price": 40,
+          "priceText": "$199",
+          "price": 199,
           "interval": "month",
-          "features": [
-            "Everything in Advance +",
-            "Up to 5,000 Store Locations",
-            "Priority Email & Chat Support"
+          "notes": [
+            "Plus usage charges"
           ],
-          "trial": null,
-          "trialDays": 0
+          "usageCharges": [
+            {
+              "meter_name": "Email Top Up",
+              "billing_scheme_type": "VolumePrice",
+              "charge_as": "COST_PER_UNIT",
+              "tiers": [
+                {
+                  "amount_per_unit": 1.0,
+                  "amount": 0.0
+                }
+              ]
+            }
+          ],
+          "features": [
+            "Unlimited store locations",
+            "Everything in Scale",
+            "100,000 form emails per month",
+            "Dedicated onboarding and support",
+            "Custom work billed via Shopify"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
         }
       ]
     },

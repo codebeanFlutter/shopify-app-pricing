@@ -1,5 +1,30 @@
 # Pricing changes
 
+## 2026-12-10T13:17:14+00:00
+
+- CB: Store Locator, Geolocation: name Codebeans Geolocation -> CB: Store Locator, Geolocation
+- CB: Store Locator, Geolocation: new plan 'Growth' ($24.99)
+- CB: Store Locator, Geolocation: new plan 'Scale' ($99)
+- CB: Store Locator, Geolocation: new plan 'Pro' ($49)
+- CB: Store Locator, Geolocation: new plan 'Free' ($0)
+- CB: Store Locator, Geolocation: new plan 'Starter' ($9.99)
+- CB: Store Locator, Geolocation: plan removed 'Advance'
+- CB: Store Locator, Geolocation: plan removed 'Free to install'
+- CB: Store Locator, Geolocation: plan removed 'Basic'
+- CB: Store Locator, Geolocation: plan removed 'Lite'
+- CB: Store Locator, Geolocation / Enterprise: priceText '$40' -> '$199'
+- CB: Store Locator, Geolocation / Enterprise: trial None -> '7-day free trial'
+- CB: Store Locator, Geolocation / Enterprise: notes None -> ['Plus usage charges']
+- CB: Store Locator, Geolocation / Enterprise: usageCharges None -> [{'meter_name': 'Email Top Up', 'billing_scheme_type': 'VolumePrice', 'charge_as': 'COST_PER_UNIT', 'tiers': [{'amount_per_unit': 1.0, 'amount': 0.0}]}]
+- CB: Store Locator, Geolocation / Enterprise: + feature 'Unlimited store locations'
+- CB: Store Locator, Geolocation / Enterprise: + feature 'Everything in Scale'
+- CB: Store Locator, Geolocation / Enterprise: + feature '100,000 form emails per month'
+- CB: Store Locator, Geolocation / Enterprise: + feature 'Dedicated onboarding and support'
+- CB: Store Locator, Geolocation / Enterprise: + feature 'Custom work billed via Shopify'
+- CB: Store Locator, Geolocation / Enterprise: - feature 'Everything in Advance +'
+- CB: Store Locator, Geolocation / Enterprise: - feature 'Up to 5,000 Store Locations'
+- CB: Store Locator, Geolocation / Enterprise: - feature 'Priority Email & Chat Support'
+
 ## 2026-12-09T17:08:28+00:00
 
 - New app: CB: Bulk Image Upload by SKU (5 plans)
