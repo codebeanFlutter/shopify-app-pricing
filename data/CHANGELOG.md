@@ -1,5 +1,24 @@
 # Pricing changes
 
+## 2026-12-11T19:56:17+00:00
+
+- New app: CB: Back in Stock & Notify Me (6 plans)
+- New app: CB: Custom Order Status (5 plans)
+- New app: CB: Hide Payment Methods (5 plans)
+- New app: CB: Hide Shipping Methods (5 plans)
+- New app: CB: Live Carts & Draft Orders (6 plans)
+- New app: CB: Search & Product Filters (8 plans)
+- New app: CB: Store Locator, Geolocation (6 plans)
+- New app: CB: Volume Discounts, BOGO (5 plans)
+- App removed from partner page: CB: Hide Shipping Methods
+- App removed from partner page: CB: Live Carts & Draft Orders
+- App removed from partner page: CB: Custom Order Status
+- App removed from partner page: CB: Volume Discounts, BOGO
+- App removed from partner page: CB: Store Locator, Geolocation
+- App removed from partner page: CB: Search & Product Filters
+- App removed from partner page: CB: Back in Stock & Notify Me
+- App removed from partner page: CB: Hide Payment Methods
+
 ## 2026-12-10T13:17:14+00:00
 
 - CB: Store Locator, Geolocation: name Codebeans Geolocation -> CB: Store Locator, Geolocation
