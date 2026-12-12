@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-11T19:56:17+00:00",
+  "updatedAt": "2026-12-12T18:41:49+00:00",
   "appCount": 15,
   "apps": [
     {
@@ -1641,10 +1641,11 @@
           "features": [
             "10 ready-made validation rules",
             "Block P.O. boxes, require house no.",
-            "VAT, phone and tax ID checks",
-            "Character, keyword and regex rules",
+            "Require apartment or unit number",
+            "Phone must match shipping country",
+            "VAT and tax ID checks (Dev)",
+            "Character, keyword and regex rules (Dev)",
             "Safe test mode before going live",
-            "Checkout favicon (Plus stores)",
             "Email support"
           ],
           "trial": null,
@@ -1657,6 +1658,9 @@
           "interval": "month",
           "features": [
             "Everything in Free",
+            "Character, keyword and regex rules",
+            "VAT number and tax ID checks",
+            "Make any address field required",
             "5 custom rules",
             "Condition Sets 1 and 2",
             "Error messages in 2 languages",

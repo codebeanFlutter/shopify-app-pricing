@@ -1,5 +1,18 @@
 # Pricing changes
 
+## 2026-12-12T18:41:49+00:00
+
+- CB: Checkout Validation Rules / Free: + feature 'Require apartment or unit number'
+- CB: Checkout Validation Rules / Free: + feature 'Phone must match shipping country'
+- CB: Checkout Validation Rules / Free: + feature 'VAT and tax ID checks (Dev)'
+- CB: Checkout Validation Rules / Free: + feature 'Character, keyword and regex rules (Dev)'
+- CB: Checkout Validation Rules / Free: - feature 'VAT, phone and tax ID checks'
+- CB: Checkout Validation Rules / Free: - feature 'Character, keyword and regex rules'
+- CB: Checkout Validation Rules / Free: - feature 'Checkout favicon (Plus stores)'
+- CB: Checkout Validation Rules / Starter: + feature 'Character, keyword and regex rules'
+- CB: Checkout Validation Rules / Starter: + feature 'VAT number and tax ID checks'
+- CB: Checkout Validation Rules / Starter: + feature 'Make any address field required'
+
 ## 2026-12-11T19:56:17+00:00
 
 - New app: CB: Back in Stock & Notify Me (6 plans)
