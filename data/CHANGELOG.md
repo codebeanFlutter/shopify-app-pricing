@@ -1,5 +1,9 @@
 # Pricing changes
 
+## 2026-12-16T14:41:35+00:00
+
+- CB: Checkout Validation Rules / Pro: + feature 'Stop gift card + store credit mix (Plus)'
+
 ## 2026-12-12T18:41:49+00:00
 
 - CB: Checkout Validation Rules / Free: + feature 'Require apartment or unit number'
