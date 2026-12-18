@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-16T14:41:35+00:00",
+  "updatedAt": "2026-12-18T09:55:22+00:00",
   "appCount": 15,
   "apps": [
     {
@@ -305,6 +305,97 @@
       ]
     },
     {
+      "slug": "cb-checkout-validation",
+      "url": "https://apps.shopify.com/cb-checkout-validation",
+      "name": "CB: Checkout Validation Rules",
+      "rating": 5.0,
+      "reviewCount": 2,
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "10 ready-made validation rules",
+            "Block P.O. boxes, require house no.",
+            "Require apartment or unit number",
+            "Phone must match shipping country",
+            "VAT and tax ID checks (Dev)",
+            "Character, keyword and regex rules (Dev)",
+            "Safe test mode before going live",
+            "Email support"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$4.99",
+          "price": 4.99,
+          "interval": "month",
+          "features": [
+            "Everything in Free",
+            "Character, keyword and regex rules",
+            "VAT number and tax ID checks",
+            "Make any address field required",
+            "5 custom rules",
+            "Condition Sets 1 and 2",
+            "Error messages in 2 languages",
+            "Import and export rules"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$9.99",
+          "price": 9.99,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "25 custom rules",
+            "Condition Set 3: B2B and history",
+            "Error messages in 5 languages",
+            "Analytics of blocked checkouts"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$19.99",
+          "price": 19.99,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Unlimited custom rules",
+            "Condition Set 4: products, plans",
+            "Error messages in every language",
+            "Stop gift card + store credit mix (Plus)",
+            "Priority support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Custom rules built for you",
+            "Setup of your rules by us",
+            "Dedicated support"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        }
+      ]
+    },
+    {
       "slug": "cb-custom-order-status",
       "url": "https://apps.shopify.com/cb-custom-order-status",
       "name": "CB: Custom Order Status",
@@ -386,6 +477,96 @@
             "Unlimited tracked orders",
             "ERP and custom integrations",
             "Dedicated onboarding"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        }
+      ]
+    },
+    {
+      "slug": "cb-customer-portal",
+      "url": "https://apps.shopify.com/cb-customer-portal",
+      "name": "CB: Wholesale Portal B2B & D2C",
+      "rating": 5.0,
+      "reviewCount": 2,
+      "currency": "USD",
+      "plans": [
+        {
+          "name": "Free",
+          "priceText": "Free",
+          "price": 0,
+          "interval": null,
+          "features": [
+            "1 registration form",
+            "10 applications a month",
+            "Manual or automatic approval",
+            "Creates B2B companies on approval",
+            "Email notifications"
+          ],
+          "trial": null,
+          "trialDays": 0
+        },
+        {
+          "name": "Starter",
+          "priceText": "$19",
+          "price": 19,
+          "interval": "month",
+          "features": [
+            "Unlimited applications",
+            "Unlimited custom forms",
+            "Conditional rules and multi-step forms",
+            "File upload and e-signature fields",
+            "Approval presets and statuses",
+            "CSV bulk import of companies",
+            "Form and email translations"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Growth",
+          "priceText": "$49",
+          "price": 49,
+          "interval": "month",
+          "features": [
+            "Everything in Starter",
+            "Customer portal in customer accounts",
+            "Quick Order by SKU and CSV order pad",
+            "Buyers manage locations and team",
+            "Access requests and buyer permissions",
+            "Shopify Flow triggers"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Pro",
+          "priceText": "$99",
+          "price": 99,
+          "interval": "month",
+          "features": [
+            "Everything in Growth",
+            "Custom portal pages and Portal Studio",
+            "ERP and API data integrations",
+            "Outgoing webhooks with replay",
+            "Incoming API keys",
+            "Private FTP/SFTP file storage",
+            "Auth0 buyer identity"
+          ],
+          "trial": "7-day free trial",
+          "trialDays": 7
+        },
+        {
+          "name": "Enterprise",
+          "priceText": "$249",
+          "price": 249,
+          "interval": "month",
+          "features": [
+            "Everything in Pro",
+            "Custom portal pages built for you",
+            "Custom ERP and CRM connectors",
+            "Guided setup and data migration",
+            "Priority support"
           ],
           "trial": "7-day free trial",
           "trialDays": 7
@@ -1626,189 +1807,8 @@
       ]
     },
     {
-      "slug": "codebeans-checkout-rules-pro",
-      "url": "https://apps.shopify.com/codebeans-checkout-rules-pro",
-      "name": "CB: Checkout Validation Rules",
-      "rating": 5.0,
-      "reviewCount": 2,
-      "currency": "USD",
-      "plans": [
-        {
-          "name": "Free",
-          "priceText": "Free",
-          "price": 0,
-          "interval": null,
-          "features": [
-            "10 ready-made validation rules",
-            "Block P.O. boxes, require house no.",
-            "Require apartment or unit number",
-            "Phone must match shipping country",
-            "VAT and tax ID checks (Dev)",
-            "Character, keyword and regex rules (Dev)",
-            "Safe test mode before going live",
-            "Email support"
-          ],
-          "trial": null,
-          "trialDays": 0
-        },
-        {
-          "name": "Starter",
-          "priceText": "$4.99",
-          "price": 4.99,
-          "interval": "month",
-          "features": [
-            "Everything in Free",
-            "Character, keyword and regex rules",
-            "VAT number and tax ID checks",
-            "Make any address field required",
-            "5 custom rules",
-            "Condition Sets 1 and 2",
-            "Error messages in 2 languages",
-            "Import and export rules"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Growth",
-          "priceText": "$9.99",
-          "price": 9.99,
-          "interval": "month",
-          "features": [
-            "Everything in Starter",
-            "25 custom rules",
-            "Condition Set 3: B2B and history",
-            "Error messages in 5 languages",
-            "Analytics of blocked checkouts"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Pro",
-          "priceText": "$19.99",
-          "price": 19.99,
-          "interval": "month",
-          "features": [
-            "Everything in Growth",
-            "Unlimited custom rules",
-            "Condition Set 4: products, plans",
-            "Error messages in every language",
-            "Stop gift card + store credit mix (Plus)",
-            "Priority support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Enterprise",
-          "priceText": "$99",
-          "price": 99,
-          "interval": "month",
-          "features": [
-            "Everything in Pro",
-            "Custom rules built for you",
-            "Setup of your rules by us",
-            "Dedicated support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        }
-      ]
-    },
-    {
-      "slug": "codebeans-onboard-b2b",
-      "url": "https://apps.shopify.com/codebeans-onboard-b2b",
-      "name": "CB: Wholesale Portal B2B & D2C",
-      "rating": 5.0,
-      "reviewCount": 2,
-      "currency": "USD",
-      "plans": [
-        {
-          "name": "Free",
-          "priceText": "Free",
-          "price": 0,
-          "interval": null,
-          "features": [
-            "1 registration form",
-            "10 applications a month",
-            "Manual or automatic approval",
-            "Creates B2B companies on approval",
-            "Email notifications"
-          ],
-          "trial": null,
-          "trialDays": 0
-        },
-        {
-          "name": "Starter",
-          "priceText": "$19",
-          "price": 19,
-          "interval": "month",
-          "features": [
-            "Unlimited applications",
-            "Unlimited custom forms",
-            "Conditional rules and multi-step forms",
-            "File upload and e-signature fields",
-            "Approval presets and statuses",
-            "CSV bulk import of companies",
-            "Form and email translations"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Growth",
-          "priceText": "$49",
-          "price": 49,
-          "interval": "month",
-          "features": [
-            "Everything in Starter",
-            "Customer portal in customer accounts",
-            "Quick Order by SKU and CSV order pad",
-            "Buyers manage locations and team",
-            "Access requests and buyer permissions",
-            "Shopify Flow triggers"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Pro",
-          "priceText": "$99",
-          "price": 99,
-          "interval": "month",
-          "features": [
-            "Everything in Growth",
-            "Custom portal pages and Portal Studio",
-            "ERP and API data integrations",
-            "Outgoing webhooks with replay",
-            "Incoming API keys",
-            "Private FTP/SFTP file storage",
-            "Auth0 buyer identity"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        },
-        {
-          "name": "Enterprise",
-          "priceText": "$249",
-          "price": 249,
-          "interval": "month",
-          "features": [
-            "Everything in Pro",
-            "Custom portal pages built for you",
-            "Custom ERP and CRM connectors",
-            "Guided setup and data migration",
-            "Priority support"
-          ],
-          "trial": "7-day free trial",
-          "trialDays": 7
-        }
-      ]
-    },
-    {
-      "slug": "shopy-wishlyst",
-      "url": "https://apps.shopify.com/shopy-wishlyst",
+      "slug": "cb-wishlist",
+      "url": "https://apps.shopify.com/cb-wishlist",
       "name": "CB: Wishlist, Save for Later",
       "rating": 5.0,
       "reviewCount": 2,

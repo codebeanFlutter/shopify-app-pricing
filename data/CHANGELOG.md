@@ -1,5 +1,14 @@
 # Pricing changes
 
+## 2026-12-18T09:55:22+00:00
+
+- New app: CB: Checkout Validation Rules (5 plans)
+- New app: CB: Wholesale Portal B2B & D2C (5 plans)
+- New app: CB: Wishlist, Save for Later (6 plans)
+- App removed from partner page: CB: Checkout Validation Rules
+- App removed from partner page: CB: Wholesale Portal B2B & D2C
+- App removed from partner page: CB: Wishlist, Save for Later
+
 ## 2026-12-16T14:41:35+00:00
 
 - CB: Checkout Validation Rules / Pro: + feature 'Stop gift card + store credit mix (Plus)'
