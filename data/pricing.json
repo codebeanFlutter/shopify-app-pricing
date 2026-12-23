@@ -1,6 +1,6 @@
 {
   "source": "https://apps.shopify.com/partners/codebeans-private-limited3",
-  "updatedAt": "2026-12-18T09:55:22+00:00",
+  "updatedAt": "2026-12-23T10:37:31+00:00",
   "appCount": 15,
   "apps": [
     {
@@ -932,7 +932,7 @@
       "url": "https://apps.shopify.com/cb-hide-payment-methods",
       "name": "CB: Hide Payment Methods",
       "rating": 5.0,
-      "reviewCount": 2,
+      "reviewCount": 3,
       "currency": "USD",
       "plans": [
         {
@@ -1028,7 +1028,7 @@
           "features": [
             "Hide, rename and sort shipping methods",
             "Unlimited simple shipping rules",
-            "28 conditions incl. weight and zip",
+            "18 conditions incl. weight and zip",
             "Add missing shipping methods",
             "Export and import rules",
             "Email support"
@@ -1059,8 +1059,8 @@
             "Everything in Starter",
             "Advanced rules, 5 conditions each",
             "AND/OR logic across 5 rule inputs",
-            "38 advanced conditions",
-            "Date, market and discount rules",
+            "31 advanced conditions",
+            "Weekday, market and discount rules",
             "Live chat support"
           ],
           "trial": "7-day free trial",
@@ -1075,7 +1075,7 @@
             "Everything in Growth",
             "Dynamic shipping rates",
             "Fixed or percentage rates",
-            "46 rate conditions incl. weight",
+            "39 rate conditions incl. weight",
             "Origin and destination rules",
             "Priority support"
           ],

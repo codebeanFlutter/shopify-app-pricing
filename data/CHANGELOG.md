@@ -1,5 +1,17 @@
 # Pricing changes
 
+## 2026-12-23T10:37:31+00:00
+
+- CB: Hide Payment Methods: reviewCount 2 -> 3
+- CB: Hide Shipping Methods / Growth: + feature '31 advanced conditions'
+- CB: Hide Shipping Methods / Growth: + feature 'Weekday, market and discount rules'
+- CB: Hide Shipping Methods / Growth: - feature '38 advanced conditions'
+- CB: Hide Shipping Methods / Growth: - feature 'Date, market and discount rules'
+- CB: Hide Shipping Methods / Pro: + feature '39 rate conditions incl. weight'
+- CB: Hide Shipping Methods / Pro: - feature '46 rate conditions incl. weight'
+- CB: Hide Shipping Methods / Free: + feature '18 conditions incl. weight and zip'
+- CB: Hide Shipping Methods / Free: - feature '28 conditions incl. weight and zip'
+
 ## 2026-12-18T09:55:22+00:00
 
 - New app: CB: Checkout Validation Rules (5 plans)
